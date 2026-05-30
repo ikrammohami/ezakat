@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary green-gold Islamic theme -->
+    <color name="colorPrimary">#1B5E20</color>       <!-- Deep green -->
+    <color name="colorPrimaryDark">#003300</color>
+    <color name="colorSecondary">#757575</color>      <!-- Grey for reset button -->
+    <color name="colorAccent">#C9A227</color>         <!-- Gold accent -->
+
+    <!-- Blue Theme Colors (from activity_main.xml) -->
+    <color name="bluePrimary">#378ADD</color>
+    <color name="blueLight">#E6F1FB</color>
+    <color name="blueDark">#1A5A96</color>
+    <color name="accentBlue">#2196F3</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F1F8F1</color>          <!-- Light green-tinted background -->
+    <color name="white">#FFFFFF</color>
+    <color name="resultCard">#E8F5E9</color>          <!-- Soft green for result card -->
+
+    <!-- Text -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textTertiary">#9E9E9E</color>
+    <color name="amberDark">#FF8F00</color>
+
+    <!-- Misc -->
+    <color name="divider">#E0E0E0</color>
+    <color name="borderLight">#E0E0E0</color>
+    <color name="inputBorder">#A5D6A7</color>         <!-- Light green input border -->
+</resources>
